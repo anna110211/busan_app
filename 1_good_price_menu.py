@@ -24,7 +24,7 @@ PRICE_COL = "가격"           # 착한가격업소 메뉴 가격 열 이름 (�
 AVG_PRICE_COL = "동종업계평균가격"  # 동종업계 평균 가격 열 (CSV에 없다면 아래 정제 코드 참고)
 # -------------------------------------------------------------
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent
 
 
 # ① 데이터 불러오기
